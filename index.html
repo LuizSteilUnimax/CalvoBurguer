@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calvo Burger | Hamburgueria Artesanal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">CALVO BURGER</div>
+    <nav>
+        <a href="#">Início</a>
+        <a href="#menu">Cardápio</a>
+        <a href="#" id="openCart">Carrinho</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>O Hambúrguer Mais Calvo da Cidade</h1>
+        <p>Suculento, sem cabelo e com muito sabor</p>
+        <button class="btn" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">Peça Agora</button>
+    </div>
+</section>
+
+<section id="menu" class="menu-section">
+    <h2>CARDÁPIO ARTESANAL</h2>
+    <div class="grid-cardapio" id="cardapioGrid"></div>
+</section>
+
+<footer>
+    <p>© 2026 Calvo Burger - Peça Já</p>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="fechar-modal">&times;</span>
+        <h3 id="modalNome"></h3>
+        <img id="modalImg" src="" alt="">
+        <p id="modalDescCompleta"></p>
+        <p><strong>Preço:</strong> <span id="modalPreco"></span></p>
+        <button class="btn-add" id="modalAddCartBtn">Adicionar ao carrinho</button>
+    </div>
+</div>
+
+<!-- CARRINHO FLUTUANTE -->
+<div class="cart-floating" id="cartFloat">
+    🛒
+    <span class="cart-count" id="cartCount">0</span>
+</div>
+
+<!-- SIDEBAR CARRINHO -->
+<div id="cartSidebar" class="cart-sidebar">
+    <div class="cart-header">
+        <span>Meu Pedido</span>
+        <button class="close-cart" id="closeCartBtn">&times;</button>
+    </div>
+    <div id="cartItemsList" class="cart-items">
+        <p style="text-align:center; color:gray;">Carrinho vazio</p>
+    </div>
+    <div class="cart-total" id="cartTotal">Total: R$ 0,00</div>
+    <button class="btn-finalizar" id="finalizarPedido">Finalizar Pedido</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
