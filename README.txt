@@ -1,7 +1,4 @@
-# Calvo Burger 🍔
-
-**Hamburgueria Artesanal** – O hambúrguer mais calvo da cidade!
-
+# Calvo Burger
 Site institucional + cardápio + carrinho de compras para a Calvo Burger.
 
 ---
